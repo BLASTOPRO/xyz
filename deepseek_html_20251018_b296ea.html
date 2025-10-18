@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLASTOPRO - Secure Payment Gateway</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="background-elements">
+        <div class="element"></div>
+        <div class="element"></div>
+        <div class="element"></div>
+        <div class="element"></div>
+    </div>
+
+    <!-- Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-bolt"></i>
+                    <span>BLASTOPRO</span>
+                </div>
+                <div class="nav-buttons">
+                    <button class="nav-btn" id="home-btn">
+                        <i class="fas fa-home"></i> HOME
+                    </button>
+                    <button class="nav-btn" id="about-me-btn">
+                        <i class="fas fa-user"></i> About Me
+                    </button>
+                    <a href="https://t.me/BLASTOPRO" target="_blank" class="nav-btn">
+                        <i class="fas fa-paper-plane"></i> Send Proof
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Secure Payment Gateway</h1>
+                    <p>Complete your purchase safely. Choose your preferred payment method and send your payment proof directly to <a href="https://t.me/BLASTOPRO" target="_blank">@BLASTOPRO</a>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods Section -->
+    <section class="payment-methods" id="payment-methods">
+        <div class="container">
+            <div class="methods-container">
+                <div class="methods-title">
+                    <h2>Select Payment Method</h2>
+                    <p>Choose your preferred payment option</p>
+                </div>
+                <div class="methods-grid">
+                    <div class="method-card" id="upi-payment-btn">
+                        <div class="method-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>UPI PAYMENT</h3>
+                        <p>Instant bank transfer</p>
+                    </div>
+                    <div class="method-card" id="crypto-payment-btn">
+                        <div class="method-icon">
+                            <i class="fab fa-bitcoin"></i>
+                        </div>
+                        <h3>Crypto Currency</h3>
+                        <p>BTC, USDT and more</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about-me" id="about-me">
+        <div class="container">
+            <div class="about-container">
+                <div class="about-title">
+                    <h2>I AM BLASTOPRO</h2>
+                </div>
+                <p>My name is Bobby (BLASTOPRO). I live in India, I am here to give you service you, if any have any more query then DM me - <a href="https://t.me/BLASTOPRO" target="_blank">@BLASTOPRO</a></p>
+                <button class="back-button" id="back-to-home-from-about">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPI Payment Section -->
+    <section class="upi-payment" id="upi-payment">
+        <div class="container">
+            <div class="upi-container">
+                <div class="upi-title">
+                    <h2>Pay via UPI</h2>
+                    <p>Scan the QR code or use the UPI ID below to complete your payment:</p>
+                </div>
+                <div class="qr-code">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=sarayu2000@fam&pn=BLASTOPRO&am=&cu=INR" alt="UPI QR Code">
+                </div>
+                <div class="upi-id">
+                    <h3>UPI ID</h3>
+                    <div class="upi-id-value">sarayu2000@fam</div>
+                    <button class="copy-btn" id="copy-upi-btn">
+                        <i class="far fa-copy"></i> Copy UPI ID
+                    </button>
+                </div>
+                
+                <!-- Important Note -->
+                <div class="important-note">
+                    <p><strong>Important:</strong> After payment, send screenshot or transaction ID to <a href="https://t.me/BLASTOPRO" target="_blank">@BLASTOPRO</a> on Telegram for confirmation.</p>
+                </div>
+                
+                <!-- Additional Info -->
+                <div class="upi-info">
+                    <p>UPI payments are processed instantly</p>
+                </div>
+                
+                <button class="back-button" id="back-to-methods-from-upi">
+                    <i class="fas fa-arrow-left"></i> Back to Payment Methods
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crypto Payment Section -->
+    <section class="crypto-payment" id="crypto-payment">
+        <div class="container">
+            <div class="crypto-container">
+                <div class="crypto-title">
+                    <h2>Pay via Crypto</h2>
+                    <p>Choose your preferred cryptocurrency:</p>
+                </div>
+                <div class="crypto-grid">
+                    <div class="crypto-card" id="usdt-payment-btn">
+                        <div class="usdt-logo">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h3>USDT</h3>
+                        <p>Fast and low fees</p>
+                    </div>
+                    <div class="crypto-card" id="btc-payment-btn">
+                        <div class="crypto-icon">
+                            <i class="fab fa-btc"></i>
+                        </div>
+                        <h3>Bitcoin (BTC)</h3>
+                        <p>Original cryptocurrency</p>
+                    </div>
+                </div>
+                
+                <!-- Important Note -->
+                <div class="important-note">
+                    <p><strong>Important:</strong> After payment, send screenshot or transaction ID to <a href="https://t.me/BLASTOPRO" target="_blank">@BLASTOPRO</a> on Telegram for confirmation.</p>
+                </div>
+                
+                <button class="back-button" id="back-to-methods-from-crypto">
+                    <i class="fas fa-arrow-left"></i> Back to Payment Methods
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- USDT Payment Section -->
+    <section class="usdt-payment" id="usdt-payment">
+        <div class="container">
+            <div class="usdt-container">
+                <div class="usdt-title">
+                    <h2>USDT (BEP20) Payment</h2>
+                    <p>Send USDT (BEP20) to the following address:</p>
+                </div>
+                <div class="qr-code">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=0x8edb77912b9c76b63251188395930519c430fe58" alt="USDT QR Code">
+                </div>
+                <div class="usdt-address">
+                    <h3>USDT Address</h3>
+                    <div class="usdt-address-value">0x8edb77912b9c76b63251188395930519c430fe58</div>
+                    <button class="copy-btn" id="copy-usdt-btn">
+                        <i class="far fa-copy"></i> Copy Address
+                    </button>
+                </div>
+                
+                <!-- Network Warning -->
+                <div class="important-note">
+                    <p><strong>Network:</strong> Make sure to use BEP20 (Binance Smart Chain) network only. Sending via other networks may result in loss of funds. After payment send proof.</p>
+                </div>
+                
+                <!-- Network Confirmation Warning -->
+                <div class="network-warning">
+                    <p>Confirm network before sending</p>
+                </div>
+                
+                <button class="back-button" id="back-to-crypto-from-usdt">
+                    <i class="fas fa-arrow-left"></i> Back to Crypto
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bitcoin Payment Section -->
+    <section class="btc-payment" id="btc-payment">
+        <div class="container">
+            <div class="btc-container">
+                <div class="btc-title">
+                    <h2>Bitcoin Payment</h2>
+                    <p>Send BTC to the following address:</p>
+                </div>
+                <div class="qr-code">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=12Yk3LPPFCVmJBbtQrgK2PfRgcH1nhDNft" alt="Bitcoin QR Code">
+                </div>
+                <div class="btc-address">
+                    <h3>Bitcoin Address</h3>
+                    <div class="btc-address-value">12Yk3LPPFCVmJBbtQrgK2PfRgcH1nhDNft</div>
+                    <button class="copy-btn" id="copy-btc-btn">
+                        <i class="far fa-copy"></i> Copy Address
+                    </button>
+                </div>
+                
+                <!-- Important Note -->
+                <div class="important-note">
+                    <p><strong>Note:</strong> Bitcoin transactions may take 10-30 minutes to confirm. Send payment proof to <a href="https://t.me/BLASTOPRO" target="_blank">@BLASTOPRO</a> after completion.</p>
+                </div>
+                
+                <!-- Network Confirmation Warning -->
+                <div class="network-warning">
+                    <p>Confirm network before sending</p>
+                </div>
+                
+                <button class="back-button" id="back-to-crypto-from-btc">
+                    <i class="fas fa-arrow-left"></i> Back to Crypto
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Notice Section -->
+    <section class="security-notice">
+        <div class="container">
+            <div class="security-container">
+                <div class="security-title">
+                    <i class="fas fa-shield-alt"></i>
+                    <h2>Security Notice</h2>
+                </div>
+                <p>Your transaction is protected with industry-standard security measures.</p>
+                <div class="security-features">
+                    <div class="security-feature">
+                        <i class="fas fa-lock"></i>
+                        <span>Secure encrypted connection</span>
+                    </div>
+                    <div class="security-feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Verified payment addresses</span>
+                    </div>
+                </div>
+                <div class="security-note">
+                    <p>Remember: Always double-check payment addresses and only send to verified accounts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Help Section -->
+    <section class="help-section">
+        <div class="container">
+            <div class="help-container">
+                <div class="help-title">
+                    <h2>Need Help?</h2>
+                </div>
+                <p>If you encounter any issues during payment:</p>
+                <a href="https://t.me/BLASTOPRO" target="_blank" class="support-btn">
+                    <i class="fab fa-telegram"></i> SUPPORT
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                &copy; 2023 BLASTOPRO Payments. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
